@@ -29,10 +29,12 @@ I work with monitoring and observability: Dynatrace at work, OpenTelemetry and G
 |---|---|---|
 | [GoodDG](https://github.com/simarc0s/GoodDG) | Gamified English-learning app | Flutter, Node.js |
 | [ImpostorGame](https://github.com/simarc0s/ImpostorGame) | Social deduction word game with online rooms | JavaScript, Supabase, Vercel |
-| [virtual-drumkit](https://github.com/AbelFDias/virtual-drumkit) | Drum kit played with hand gestures, with Abel Dias | Python, OpenCV, MediaPipe |
+| [virtual-drumkit](https://github.com/AbelFDias/virtual-drumkit) | Drum kit played with hand gestures through a webcam | Python, OpenCV, MediaPipe |
 | [Previsao_Carros_Usados](https://github.com/simarc0s/Previsao_Carros_Usados) | Used car price prediction | Python, scikit-learn |
 | [Heredity](https://github.com/simarc0s/Heredity) | Genetic trait inference with Bayesian networks | Python |
 | [PageRankerAI](https://github.com/simarc0s/PageRankerAI) | PageRank by sampling and by iteration | Python |
+
+GoodDG, virtual-drumkit, Heredity and PageRankerAI were built with [Abel Dias](https://github.com/AbelFDias).
 
 ### Outside of code
 
