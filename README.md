@@ -2,7 +2,7 @@
 
 **Observability Engineer @ Atos** · Systems Engineer · Cybersecurity postgraduate student
 
-I work with monitoring and observability: Dynatrace at work, OpenTelemetry and Grafana in my own projects.
+I work in observability with Dynatrace, OpenTelemetry and the Grafana stack, with Dynatrace as my main platform.
 
 - Systems Engineering and IT Technologies graduate from Universidade do Algarve
 - Currently studying for the Dynatrace Associate certification
@@ -21,7 +21,7 @@ I work with monitoring and observability: Dynatrace at work, OpenTelemetry and G
 
 ### Main project
 
-**[ByteBurger](https://github.com/simarc0s/ByteBurger)**: a burger ordering app built to practise observability from end to end. The Flask API is instrumented with OpenTelemetry, with metrics in Prometheus and Mimir, logs in Loki and traces in Tempo. Grafana dashboards and Alertmanager email alerts sit on top, and it all runs with Docker Compose.
+**[ByteBurger](https://github.com/simarc0s/ByteBurger)**: a burger ordering app with observability from end to end. The Flask API is instrumented with OpenTelemetry, with metrics in Prometheus and Mimir, logs in Loki and traces in Tempo. Grafana dashboards and Alertmanager email alerts sit on top, and it all runs with Docker Compose.
 
 ### Other projects
 
