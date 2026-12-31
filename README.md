@@ -1,68 +1,39 @@
-<h2 align="center">simarc0s</h2>
-<p align="center"><samp>Systems Engineer | Focused on Infrastructure, Observability & Cybersecurity</samp></p>
+# Simão Marcos
 
----
+**Observability Engineer @ Atos** · Systems Engineer · Cybersecurity postgraduate student
 
-### About me
-- 🎓 Systems Engineering & IT Technologies graduate @ UAlg
-- 🧭 Interested in web/mobile apps, algorithms, and small experiments that teach something new
-- 🛠️ I like lightweight stacks and focused projects
-  
----
+I work with monitoring and observability: Dynatrace at work, OpenTelemetry and Grafana in my own projects.
 
-### 🔧 Tech stack
-<p align="center">
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/python/python-original.svg" height="30" alt="Python" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/flask/flask-original.svg" height="30" alt="Flask" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/javascript/javascript-original.svg" height="30" alt="JavaScript" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/html5/html5-original.svg" height="30" alt="HTML5" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/dart/dart-original.svg" height="30" alt="Dart" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/flutter/flutter-original.svg" height="30" alt="Flutter" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/nodejs/nodejs-original.svg" height="30" alt="Node.js" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/postgresql/postgresql-original.svg" height="30" alt="PostgreSQL" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/mysql/mysql-original.svg" height="30" alt="MySQL" />
-  <span>&nbsp;</span>
-  <code>Hive</code>
-  <code>Provider</code>
-</p>
+- Systems Engineering and IT Technologies graduate from Universidade do Algarve
+- Currently studying for the Dynatrace Associate certification
+- [LinkedIn](https://www.linkedin.com/in/simaobmarcos)
 
----
+### Stack
 
-### ✨ Featured projects
+**Observability**\
+![Dynatrace](https://img.shields.io/badge/Dynatrace-21262d?style=flat-square&logo=dynatrace&logoColor=white) ![OpenTelemetry](https://img.shields.io/badge/OpenTelemetry-21262d?style=flat-square&logo=opentelemetry&logoColor=white) ![Grafana](https://img.shields.io/badge/Grafana-21262d?style=flat-square&logo=grafana&logoColor=white) ![Prometheus](https://img.shields.io/badge/Prometheus-21262d?style=flat-square&logo=prometheus&logoColor=white) ![Loki](https://img.shields.io/badge/Loki-21262d?style=flat-square) ![Tempo](https://img.shields.io/badge/Tempo-21262d?style=flat-square) ![Mimir](https://img.shields.io/badge/Mimir-21262d?style=flat-square)
 
-- GoodDG — gamified English learning (Duolingo‑style).  
-  Flutter Web app with offline‑first storage (Hive) and state with Provider; GitHub OAuth via a small Node.js proxy. Includes interactive quizzes, cultural snippets, and daily challenges.  
-  Repo: [simarc0s/GoodDG](https://github.com/simarc0s/GoodDG)
+**Infrastructure**\
+![Docker](https://img.shields.io/badge/Docker-21262d?style=flat-square&logo=docker&logoColor=white) ![Linux](https://img.shields.io/badge/Linux-21262d?style=flat-square&logo=linux&logoColor=white) ![Git](https://img.shields.io/badge/Git-21262d?style=flat-square&logo=git&logoColor=white)
 
-- ByteBurger — client–server app to manage burger orders.  
-  REST API built with Flask + JWT auth and SQLite persistence. Provides clean endpoints to create, list, update, and delete orders, with simple request/response models for quick testing.  
-  Repo: [simarc0s/ByteBurger](https://github.com/simarc0s/ByteBurger)
+**Development**\
+![Python](https://img.shields.io/badge/Python-21262d?style=flat-square&logo=python&logoColor=white) ![Flask](https://img.shields.io/badge/Flask-21262d?style=flat-square&logo=flask&logoColor=white) ![JavaScript](https://img.shields.io/badge/JavaScript-21262d?style=flat-square&logo=javascript&logoColor=white) ![Node.js](https://img.shields.io/badge/Node.js-21262d?style=flat-square&logo=nodedotjs&logoColor=white) ![Flutter](https://img.shields.io/badge/Flutter-21262d?style=flat-square&logo=flutter&logoColor=white) ![SQL](https://img.shields.io/badge/SQL-21262d?style=flat-square)
 
-- PageRankerAI — practical PageRank implementation and experiments.  
-  Implements both sampling and iterative methods, with configurable teleport probability. Includes utilities to export results and compare runs for analysis.  
-  Repo: [simarc0s/PageRankerAI](https://github.com/simarc0s/PageRankerAI)
+### Main project
 
-- Heredity — probabilistic genetic trait analysis using Bayesian networks.  
-  Python project that infers gene copy distributions (0/1/2) and trait expression probabilities in families; includes visualization (family tree + Bayesian network), verbose educational mode, and synthetic family generator for experimentation.  
-  Repo: [simarc0s/Heredity](https://github.com/simarc0s/Heredity)
+**[ByteBurger](https://github.com/simarc0s/ByteBurger)**: a burger ordering app built to practise observability from end to end. The Flask API is instrumented with OpenTelemetry, with metrics in Prometheus and Mimir, logs in Loki and traces in Tempo. Grafana dashboards and Alertmanager email alerts sit on top, and it all runs with Docker Compose.
 
-- Previsao_Carros_Usados — machine learning for used car price prediction.  
-  End‑to‑end workflow: data cleaning, feature engineering (categorical encoding, mileage/age interactions), model training (regression ensembles) and evaluation to estimate fair market values.  
-  Repo: [simarc0s/Previsao_Carros_Usados](https://github.com/simarc0s/Previsao_Carros_Usados)
+### Other projects
 
----
+| Project | What it is | Built with |
+|---|---|---|
+| [GoodDG](https://github.com/simarc0s/GoodDG) | Gamified English-learning app | Flutter, Node.js |
+| [ImpostorGame](https://github.com/simarc0s/ImpostorGame) | Social deduction word game with online rooms | JavaScript, Supabase, Vercel |
+| [virtual-drumkit](https://github.com/AbelFDias/virtual-drumkit) | Drum kit played with hand gestures, with Abel Dias | Python, OpenCV, MediaPipe |
+| [Previsao_Carros_Usados](https://github.com/simarc0s/Previsao_Carros_Usados) | Used car price prediction | Python, scikit-learn |
+| [Heredity](https://github.com/simarc0s/Heredity) | Genetic trait inference with Bayesian networks | Python |
+| [PageRankerAI](https://github.com/simarc0s/PageRankerAI) | PageRank by sampling and by iteration | Python |
 
-### 🎵 Outside of code
-- Big music fan — I play guitar (mostly rock/metal)
-- I enjoy games (single‑player (preferably) and co‑op)
-- Gym enjoyer — consistency > intensity
+### Outside of code
 
----
-
-### 📊 Most used languages
-<!-- Only this card; no profile stats, counters or streaks -->
-<p align="center">
-  <img height="160" alt="Top languages" src="https://github-readme-stats.vercel.app/api/top-langs/?username=simarc0s&layout=compact&hide_border=true" />
-</p>
-
-<p align="center"><samp>Always improving — suggestions welcome.</samp></p>
+Guitar (mostly metal), single-player games and the gym.
